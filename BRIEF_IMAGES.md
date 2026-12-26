@@ -46,6 +46,15 @@ Palette : bleu nuit, or, champagne.
 - **cadeaux** : Boîtes bleu nuit et or, masques de fête, cotillons, lumière scintillante.
 - **lettre** : Enveloppe ivoire et ruban doré sur une table de fête, étincelles et feux d'artifice en forme de cœur au loin.
 
+### Saint-Valentin : dossier `images/valentin/`
+Palette claire et romantique : rose tendre, rouge framboise, crème, touches d'or.
+- **accueil** : Table intime pour deux sur une terrasse fleurie à l'heure dorée, nappe crème, bouquet de roses rouges et roses, deux coupes de champagne rosé, bougies, pétales, guirlandes lumineuses, ciel rose au-dessus d'une ville romantique.
+- **soir** : Petit restaurant privé aux murs framboise, banquette de velours rose, table pour deux, roses, chandelles, grande fenêtre sur un ciel rose et la lune.
+- **chambre** : Lit aux draps crème et rose, cœur de pétales sur la couverture, bouquet de roses, chandelles, voilages légers, lumière du soir.
+- **toast** : Deux coupes de champagne rosé, fraises et chocolats fins, pétales de rose, chandelle, nappe crème.
+- **cadeaux** : Boîtes framboise et crème aux rubans dorés, l'une en forme de cœur, entrouverte et lumineuse, roses et chocolats.
+- **lettre** : Enveloppe crème scellée d'un cœur de cire rouge, rose, plume et chandelle sur un secrétaire ancien.
+
 ### Anniversaire : dossier `images/anniversaire/`
 Palette : prune, rose, or, touches turquoise.
 - **accueil** : Terrasse intime le soir décorée de ballons roses et dorés, gâteau aux bougies allumées, guirlandes lumineuses, pétales au sol.
