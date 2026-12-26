@@ -109,12 +109,34 @@ Palette : rouge brique, safran, émeraude, or.
 - **cadeaux** : Coffrets de bois sculpté, étoffes précieuses, épices, l'un des coffrets ouvert et lumineux.
 - **lettre** : Parchemin roulé et ruban safran, rose et lanterne sur un plateau de cuivre, dunes au clair de lune.
 
+### Cocon : dossier `images/cocon/`
+Palette claire : crème, miel, rose poudré, brun chaud. Paisible et tendre.
+- **accueil** : Alcôve douillette près d'une grande fenêtre sous une pluie fine, banquette couverte de coussins crème et d'un épais plaid de laine, deux tasses fumantes sur un plateau de bois, bougies couleur miel, roses pâles et gypsophile, livres anciens, lumière dorée très douce.
+- **soir** : Petit salon aux murs crème, grand fauteuil moelleux pour deux, plaid de laine, foyer doux, lampe à abat-jour de lin, pluie derrière la vitre, centre de l'image dégagé et lumineux.
+- **chambre** : Lit très moelleux aux draps de lin crème et rose poudré, montagne d'oreillers, couverture tricotée, guirlande lumineuse discrète, lumière du matin.
+- **toast** : Deux grandes tasses de chocolat chaud fumant, biscuits, miel, cannelle et petites fleurs sur une table de bois clair.
+- **cadeaux** : Panier d'osier rempli de douceurs : chaussettes de laine, savon, bougie, petits paquets de papier kraft aux rubans roses, l'un entrouvert et lumineux.
+- **lettre** : Enveloppe de papier artisanal, fleurs séchées, ruban rose et bougie au miel sur un plaid de laine, gouttes de pluie sur la vitre.
+
+### Le Salon Rouge : dossier `images/rouge/`
+Palette : rouge profond, noir, argent vieilli, lueur de chandelles. Élégant et suggestif, jamais explicite. Joins `images/rouge/accueil.webp` comme référence.
+- **accueil** : fait.
+- **soir** : Salon privé aux murs de velours rouge, deux fauteuils capitonnés face à face, foyer, lustre à chandelles, vitrail aux roses, masque de dentelle noire sur un guéridon.
+- **chambre** : Lit à baldaquin noir aux rideaux rouges, draps de satin rouge et noir, rubans de satin noués aux colonnes, bandeau de soie sur l'oreiller, chandelles.
+- **toast** : Deux verres de vin rouge, rose rouge, plume noire, ruban de satin et chandelle sur un plateau d'argent.
+- **cadeaux** : Coffret noir doublé de velours rouge, entrouvert et lumineux : masque de dentelle, plume, ruban, clé ancienne.
+- **lettre** : Parchemin roulé sans écriture, cire rouge, plume et encrier, rose et chandelle sur un bureau d'ébène : le pacte.
+
 ## Si le résultat ne va pas
 
 - **Trop dessin animé** : « Plus réaliste et peint, avec la richesse de détails et la lumière des images jointes. »
 - **Une personne apparaît** : « Même image, sans aucune personne ni silhouette. »
 - **Du texte apparaît** : « Même image, sans aucun texte ni symbole ressemblant à des lettres. »
 - **Sujet trop près du bord** : « Même scène, sujet centré, avec plus d'espace autour. »
+
+## Ajouter un nouveau thème pendant l'année
+
+Même méthode : une palette, six scènes, et le style commun. Donne-moi le nom, l'ambiance et l'image `accueil`, et j'ajoute les couleurs, les textes, les questions et les défis.
 
 ## Livraison
 
