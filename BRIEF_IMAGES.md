@@ -24,7 +24,7 @@ Garde les mêmes couleurs, la même lumière et le même niveau de détail d'une
 
 ## Où on en est
 
-Il reste **30 images**. Noël, Le Salon Rouge, La Saint-Jean, Maroc, Grèce et Italie sont complets.
+Il reste **18 images**. Noël, Le Salon Rouge, La Saint-Jean, Maroc, Grèce, Italie, Dans le Sud et Pâques sont complets.
 
 | Ordre | Thème | Images à faire |
 |---|---|---|
@@ -33,8 +33,6 @@ Il reste **30 images**. Noël, Le Salon Rouge, La Saint-Jean, Maroc, Grèce et I
 | 3 | Cocon | cadeaux |
 | 4 | Saint-Valentin | accueil, soir, chambre, toast, cadeaux, lettre |
 | 5 | Anniversaire | accueil, soir, chambre, toast, cadeaux, lettre |
-| 6 | Pâques | accueil, soir, chambre, toast, cadeaux, lettre |
-| 7 | Dans le Sud | accueil, soir, chambre, toast, cadeaux, lettre |
 
 Pour avancer vite, fais d'abord `accueil`, `soir` et `chambre` : ce sont les trois images les plus visibles.
 
@@ -164,86 +162,6 @@ Format paysage, 1536 × 1024. Thème : Anniversaire. Palette : prune, rose, or, 
 
 ```text
 Format paysage, 1536 × 1024. Thème : Anniversaire. Palette : prune, rose, or, touches turquoise. Enveloppe rose et ruban de satin près d'un gâteau aux bougies fumantes, confettis. Ambiance de soirée, bas de l'image sombre.
-```
-
-## Pâques (pour le printemps)
-
-Référence à joindre : `images/velours/accueil.webp`, puis ta nouvelle image d'accueil de ce thème pour les suivantes.
-
-**accueil**
-
-```text
-Format portrait, 1024 × 1536. Thème : Pâques. Palette : lilas, vert tendre, jaune doux, crème. Jardin de printemps au lever du soleil, cerisiers en fleurs, balançoire en bois pour deux, œufs peints cachés dans l'herbe. Lumière claire et douce, image lumineuse.
-```
-
-**soir**
-
-```text
-Format paysage, 1536 × 1024. Thème : Pâques. Palette : lilas, vert tendre, jaune doux, crème. Véranda fleurie, fauteuil crème, tulipes et jacinthes, plateau de chocolats, lumière dorée. Lumière claire et douce, image lumineuse.
-```
-
-**chambre**
-
-```text
-Format paysage, 1536 × 1024. Thème : Pâques. Palette : lilas, vert tendre, jaune doux, crème. Chambre claire aux draps de lin crème et lilas, branches fleuries, rideaux légers, soleil doux. Lumière claire et douce, image lumineuse.
-```
-
-**toast**
-
-```text
-Format paysage, 1536 × 1024. Thème : Pâques. Palette : lilas, vert tendre, jaune doux, crème. Deux coupes de mimosa, chocolats fins, tulipes, nappe de lin. Lumière claire et douce, image lumineuse.
-```
-
-**cadeaux**
-
-```text
-Format paysage, 1536 × 1024. Thème : Pâques. Palette : lilas, vert tendre, jaune doux, crème. Panier d'œufs peints et de chocolats, rubans lilas, l'un des œufs entrouvert et lumineux. Lumière claire et douce, image lumineuse.
-```
-
-**lettre**
-
-```text
-Format paysage, 1536 × 1024. Thème : Pâques. Palette : lilas, vert tendre, jaune doux, crème. Enveloppe crème et brin de cerisier sur une table de jardin, pétales qui tombent. Lumière claire et douce, image lumineuse.
-```
-
-## Dans le Sud
-
-Référence à joindre : `images/velours/accueil.webp`, puis ta nouvelle image d'accueil de ce thème pour les suivantes.
-
-**accueil**
-
-```text
-Format portrait, 1024 × 1536. Thème : Dans le Sud. Palette : corail, turquoise, or du couchant. Plage tropicale au coucher du soleil, palmiers, hamac pour deux, flambeaux, mer turquoise calme. Ambiance de soirée, bas de l'image sombre.
-```
-
-**soir**
-
-```text
-Format paysage, 1536 × 1024. Thème : Dans le Sud. Palette : corail, turquoise, or du couchant. Terrasse de villa face à la mer, canapé en rotin, lanternes, fleurs d'hibiscus, ciel corail. Ambiance de soirée, bas de l'image sombre.
-```
-
-**chambre**
-
-```text
-Format paysage, 1536 × 1024. Thème : Dans le Sud. Palette : corail, turquoise, or du couchant. Chambre de bungalow avec lit à moustiquaire blanche, pétales, portes ouvertes sur la plage au crépuscule. Ambiance de soirée, bas de l'image sombre.
-```
-
-**toast**
-
-```text
-Format paysage, 1536 × 1024. Thème : Dans le Sud. Palette : corail, turquoise, or du couchant. Deux cocktails colorés sur un bar de bois, fruits, fleurs tropicales, mer et soleil couchant. Ambiance de soirée, bas de l'image sombre.
-```
-
-**cadeaux**
-
-```text
-Format paysage, 1536 × 1024. Thème : Dans le Sud. Palette : corail, turquoise, or du couchant. Panier tressé, coquillages, boîtes aux rubans corail, orchidées, lumière chaude. Ambiance de soirée, bas de l'image sombre.
-```
-
-**lettre**
-
-```text
-Format paysage, 1536 × 1024. Thème : Dans le Sud. Palette : corail, turquoise, or du couchant. Enveloppe et fleur de frangipanier sur le sable, cœur dessiné par des bougies, vagues douces. Ambiance de soirée, bas de l'image sombre.
 ```
 
 ## Si le résultat ne va pas
