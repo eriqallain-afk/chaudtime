@@ -109,12 +109,25 @@ Palette : rouge brique, safran, émeraude, or.
 - **cadeaux** : Coffrets de bois sculpté, étoffes précieuses, épices, l'un des coffrets ouvert et lumineux.
 - **lettre** : Parchemin roulé et ruban safran, rose et lanterne sur un plateau de cuivre, dunes au clair de lune.
 
+### Le Salon Rouge : dossier `images/rouge/`
+Palette : rouge profond, noir, argent vieilli, lueur de chandelles. Élégant et suggestif, jamais explicite. Joins `images/rouge/accueil.webp` comme référence.
+- **accueil** : fait.
+- **soir** : Salon privé aux murs de velours rouge, deux fauteuils capitonnés face à face, foyer, lustre à chandelles, vitrail aux roses, masque de dentelle noire sur un guéridon.
+- **chambre** : Lit à baldaquin noir aux rideaux rouges, draps de satin rouge et noir, rubans de satin noués aux colonnes, bandeau de soie sur l'oreiller, chandelles.
+- **toast** : Deux verres de vin rouge, rose rouge, plume noire, ruban de satin et chandelle sur un plateau d'argent.
+- **cadeaux** : Coffret noir doublé de velours rouge, entrouvert et lumineux : masque de dentelle, plume, ruban, clé ancienne.
+- **lettre** : Parchemin roulé sans écriture, cire rouge, plume et encrier, rose et chandelle sur un bureau d'ébène : le pacte.
+
 ## Si le résultat ne va pas
 
 - **Trop dessin animé** : « Plus réaliste et peint, avec la richesse de détails et la lumière des images jointes. »
 - **Une personne apparaît** : « Même image, sans aucune personne ni silhouette. »
 - **Du texte apparaît** : « Même image, sans aucun texte ni symbole ressemblant à des lettres. »
 - **Sujet trop près du bord** : « Même scène, sujet centré, avec plus d'espace autour. »
+
+## Ajouter un nouveau thème pendant l'année
+
+Même méthode : une palette, six scènes, et le style commun. Donne-moi le nom, l'ambiance et l'image `accueil`, et j'ajoute les couleurs, les textes, les questions et les défis.
 
 ## Livraison
 

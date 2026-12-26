@@ -3,7 +3,7 @@
 Un site de soirée coquine pour couples adultes, sur place ou à distance : visio, messages, voix, jeux, défis, surprises, souvenirs et musique.
 
 - Tout tient dans `index.html` : aucun serveur ni compte. `heic.js` lit les photos iPhone ([heic-to](https://github.com/hoppergee/heic-to) 1.6.7, LGPL-3.0, non modifiée).
-- Dix thèmes au choix, partagés par les deux personnes : classique noir, Noël, jour de l'An, anniversaire, Saint-Jean, Pâques, Sud, Italie, Grèce, Maroc.
+- Onze thèmes au choix, partagés par les deux personnes : classique noir, Noël, jour de l'An, anniversaire, Saint-Jean, Pâques, Sud, Italie, Grèce, Maroc et Le Salon Rouge (pacte, code des feux et jeu « À tes ordres » exclusifs).
 - Réservé aux 18 ans et plus. Les jeux suivent toujours le niveau le plus doux des deux.
 
 ## Ajouter les images d'un thème
