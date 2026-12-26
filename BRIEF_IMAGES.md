@@ -24,7 +24,7 @@ Garde les mêmes couleurs, la même lumière et le même niveau de détail d'une
 
 ## Où on en est
 
-Il reste **12 images**. Noël, Le Salon Rouge, La Saint-Jean, Maroc, Grèce, Italie, Dans le Sud et Pâques sont complets.
+Il reste **12 images**. Noël, Le Salon Rouge, La Saint-Jean, Maroc, Grèce, Italie, Sous les tropiques et Pâques sont complets.
 
 | Ordre | Thème | Images à faire |
 |---|---|---|
