@@ -24,7 +24,7 @@ Garde les mêmes couleurs, la même lumière et le même niveau de détail d'une
 
 ## Où on en est
 
-Il reste **42 images**. Noël, Le Salon Rouge, La Saint-Jean et Maroc sont complets.
+Il reste **36 images**. Noël, Le Salon Rouge, La Saint-Jean, Maroc et Grèce sont complets.
 
 | Ordre | Thème | Images à faire |
 |---|---|---|
@@ -36,7 +36,6 @@ Il reste **42 images**. Noël, Le Salon Rouge, La Saint-Jean et Maroc sont compl
 | 6 | Pâques | accueil, soir, chambre, toast, cadeaux, lettre |
 | 7 | Dans le Sud | accueil, soir, chambre, toast, cadeaux, lettre |
 | 8 | Italie | accueil, soir, chambre, toast, cadeaux, lettre |
-| 9 | Grèce | accueil, soir, chambre, toast, cadeaux, lettre |
 
 Pour avancer vite, fais d'abord `accueil`, `soir` et `chambre` : ce sont les trois images les plus visibles.
 
@@ -286,46 +285,6 @@ Format paysage, 1536 × 1024. Thème : Italie. Palette : terracotta, vert olive,
 
 ```text
 Format paysage, 1536 × 1024. Thème : Italie. Palette : terracotta, vert olive, rouge vin, or. Enveloppe au sceau de cire rouge, rose et verre de vin sur un muret de pierre, coucher de soleil toscan. Ambiance de soirée, bas de l'image sombre.
-```
-
-## Grèce
-
-Référence à joindre : `images/velours/accueil.webp`, puis ta nouvelle image d'accueil de ce thème pour les suivantes.
-
-**accueil**
-
-```text
-Format portrait, 1024 × 1536. Thème : Grèce. Palette : blanc, bleu égéen, rose bougainvillier. Village blanc aux dômes bleus au-dessus de la mer, inspiré de Santorin, bougainvilliers, terrasse pour deux, lumière dorée de fin de journée. Lumière claire et douce, image lumineuse.
-```
-
-**soir**
-
-```text
-Format paysage, 1536 × 1024. Thème : Grèce. Palette : blanc, bleu égéen, rose bougainvillier. Terrasse blanche avec coussins bleus, lanternes, mer à perte de vue, ciel rose. Lumière claire et douce, image lumineuse.
-```
-
-**chambre**
-
-```text
-Format paysage, 1536 × 1024. Thème : Grèce. Palette : blanc, bleu égéen, rose bougainvillier. Suite blanche aux formes arrondies, lit de lin blanc et bleu, petite piscine privée et mer au crépuscule. Lumière claire et douce, image lumineuse.
-```
-
-**toast**
-
-```text
-Format paysage, 1536 × 1024. Thème : Grèce. Palette : blanc, bleu égéen, rose bougainvillier. Deux verres de vin blanc, olives, figues, table blanche face à la mer. Lumière claire et douce, image lumineuse.
-```
-
-**cadeaux**
-
-```text
-Format paysage, 1536 × 1024. Thème : Grèce. Palette : blanc, bleu égéen, rose bougainvillier. Boîtes blanches aux rubans bleus, coquillages, branche d'olivier, bougainvilliers. Lumière claire et douce, image lumineuse.
-```
-
-**lettre**
-
-```text
-Format paysage, 1536 × 1024. Thème : Grèce. Palette : blanc, bleu égéen, rose bougainvillier. Enveloppe blanche et sceau bleu, fleurs de bougainvillier sur un muret blanc, coucher de soleil sur la mer. Lumière claire et douce, image lumineuse.
 ```
 
 ## Si le résultat ne va pas
