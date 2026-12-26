@@ -24,12 +24,12 @@ Garde les mêmes couleurs, la même lumière et le même niveau de détail d'une
 
 ## Où on en est
 
-Il reste **13 images**. Noël, Le Salon Rouge, La Saint-Jean, Maroc, Grèce, Italie, Dans le Sud et Pâques sont complets.
+Il reste **12 images**. Noël, Le Salon Rouge, La Saint-Jean, Maroc, Grèce, Italie, Dans le Sud et Pâques sont complets.
 
 | Ordre | Thème | Images à faire |
 |---|---|---|
 | 1 | Jour de l'An | toast, cadeaux |
-| 2 | Classique noir | toast, cadeaux, lettre |
+| 2 | Classique noir | toast, cadeaux |
 | 3 | Cocon | cadeaux |
 | 4 | Saint-Valentin | accueil |
 | 5 | Anniversaire | accueil, soir, chambre, toast, cadeaux, lettre |
@@ -66,12 +66,6 @@ Format paysage, 1536 × 1024. Thème : Classique noir. Palette : noir profond, a
 
 ```text
 Format paysage, 1536 × 1024. Thème : Classique noir. Palette : noir profond, argent, blanc, lueur de bougie. Boîtes noires aux rubans d'argent, l'une entrouverte d'où sort une lumière dorée. Ambiance de soirée, bas de l'image sombre.
-```
-
-**lettre**
-
-```text
-Format paysage, 1536 × 1024. Thème : Classique noir. Palette : noir profond, argent, blanc, lueur de bougie. Enveloppe ivoire scellée de cire noire, plume, rose blanche et bougie sur un bureau ancien. Ambiance de soirée, bas de l'image sombre.
 ```
 
 ## Cocon
