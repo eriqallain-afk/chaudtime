@@ -898,7 +898,8 @@ const ns=(m,cls='')=>{const d=h('div',{class:'scene '+cls,'aria-hidden':'true'})
 const spots=[[300,96],[272,132],[326,140],[252,170],[300,176],[346,182],[232,214],[282,220],[330,214],[372,226],[216,256],[262,262],[312,258],[356,266],[396,262]];
 /* images d’un thème : images/<thème>/accueil, soir, chambre, toast, cadeaux, lettre (.webp, .jpg ou .png) ; sinon, décor dessiné */
 const PLACE={bougie:'soir',toast:'toast',pres:'chambre',lettre:'lettre',cadeaux:'cadeaux',soir:'soir',chambre:'chambre',accueil:'accueil'},IMGS={};
-const img=k=>{const u=IMGS[themeNow()]?.[PLACE[k]];return u?`<img src="${u}" alt="">`:`<svg><use href="#d-${k}"/></svg>`};
+// Image de chapitre pas encore faite : une autre vraie image du même thème ; le dessin sert seulement aux thèmes sans aucune image
+const img=k=>{const I=IMGS[themeNow()]||{},u=I[PLACE[k]]||I.accueil||I.soir;return u?`<img src="${u}" alt="">`:`<svg><use href="#d-${k}"/></svg>`};
 function cherche(t){if(IMGS[t])return;const o=IMGS[t]={};for(const p of new Set(Object.values(PLACE))){const l=['webp','jpg','png'],go=()=>{const x=l.shift();if(!x)return;const u=`images/${t}/${p}.${x}`,i=new Image;i.onload=()=>{o[p]=u;if(themeNow()===t){clearTimeout(cherche.t);cherche.t=setTimeout(theme,60)}};i.onerror=go;i.src=u};go()}}
 const souffle=(d,on)=>{if(themeNow()!=='cocon')return d;const t=`animation-delay:-${Date.now()%12000}ms`;d.append(h('div',{class:'souffle'},h('i',{style:t}),...(on?['Inspire…','Garde…','Souffle…']:['Prêts ?']).map(x=>h('span',{class:on?'':'seul',style:t},x))));return d};
 const ACTS=[
