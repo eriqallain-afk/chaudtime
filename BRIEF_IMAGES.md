@@ -24,13 +24,13 @@ Garde les mêmes couleurs, la même lumière et le même niveau de détail d'une
 
 ## Où on en est
 
-Il reste **53 images**. Noël, Le Salon Rouge et La Saint-Jean sont complets.
+Il reste **48 images**. Noël, Le Salon Rouge et La Saint-Jean sont complets.
 
 | Ordre | Thème | Images à faire |
 |---|---|---|
 | 1 | Jour de l'An | toast, cadeaux |
 | 2 | Classique noir | toast, cadeaux, lettre |
-| 3 | Cocon | accueil, soir, chambre, toast, cadeaux, lettre |
+| 3 | Cocon | cadeaux |
 | 4 | Saint-Valentin | accueil, soir, chambre, toast, cadeaux, lettre |
 | 5 | Anniversaire | accueil, soir, chambre, toast, cadeaux, lettre |
 | 6 | Pâques | accueil, soir, chambre, toast, cadeaux, lettre |
@@ -81,42 +81,12 @@ Format paysage, 1536 × 1024. Thème : Classique noir. Palette : noir profond, a
 
 ## Cocon
 
-Référence à joindre : `images/velours/accueil.webp`, puis ta nouvelle image d'accueil de ce thème pour les suivantes.
-
-**accueil**
-
-```text
-Format portrait, 1024 × 1536. Thème : Cocon. Palette : crème, miel, rose poudré, brun chaud. Alcôve douillette près d'une grande fenêtre sous une pluie fine, banquette couverte de coussins crème et d'un épais plaid de laine, deux tasses fumantes sur un plateau de bois, bougies couleur miel, roses pâles et gypsophile, livres anciens, lumière dorée très douce. Lumière claire et douce, image lumineuse.
-```
-
-**soir**
-
-```text
-Format paysage, 1536 × 1024. Thème : Cocon. Palette : crème, miel, rose poudré, brun chaud. Petit salon aux murs crème, grand fauteuil moelleux pour deux, plaid de laine, foyer doux, lampe à abat-jour de lin, pluie derrière la vitre, centre de l'image dégagé et lumineux. Lumière claire et douce, image lumineuse.
-```
-
-**chambre**
-
-```text
-Format paysage, 1536 × 1024. Thème : Cocon. Palette : crème, miel, rose poudré, brun chaud. Lit très moelleux aux draps de lin crème et rose poudré, montagne d'oreillers, couverture tricotée, guirlande lumineuse discrète, lumière du matin. Lumière claire et douce, image lumineuse.
-```
-
-**toast**
-
-```text
-Format paysage, 1536 × 1024. Thème : Cocon. Palette : crème, miel, rose poudré, brun chaud. Deux grandes tasses de chocolat chaud fumant, biscuits, miel, cannelle et petites fleurs sur une table de bois clair. Lumière claire et douce, image lumineuse.
-```
+Référence à joindre : `images/cocon/soir.webp`.
 
 **cadeaux**
 
 ```text
 Format paysage, 1536 × 1024. Thème : Cocon. Palette : crème, miel, rose poudré, brun chaud. Panier d'osier rempli de douceurs : chaussettes de laine, savon, bougie, petits paquets de papier kraft aux rubans roses, l'un entrouvert et lumineux. Lumière claire et douce, image lumineuse.
-```
-
-**lettre**
-
-```text
-Format paysage, 1536 × 1024. Thème : Cocon. Palette : crème, miel, rose poudré, brun chaud. Enveloppe de papier artisanal, fleurs séchées, ruban rose et bougie au miel sur un plaid de laine, gouttes de pluie sur la vitre. Lumière claire et douce, image lumineuse.
 ```
 
 ## Saint-Valentin (pour le 14 février)
