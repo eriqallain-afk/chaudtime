@@ -24,33 +24,26 @@ Garde les mêmes couleurs, la même lumière et le même niveau de détail d'une
 
 ## Où on en est
 
-Il reste **61 images**. Noël et Le Salon Rouge sont complets.
+Il reste **53 images**. Noël, Le Salon Rouge et La Saint-Jean sont complets.
 
 | Ordre | Thème | Images à faire |
 |---|---|---|
-| 1 | Jour de l'An | chambre, toast, cadeaux, lettre |
+| 1 | Jour de l'An | toast, cadeaux |
 | 2 | Classique noir | toast, cadeaux, lettre |
 | 3 | Cocon | accueil, soir, chambre, toast, cadeaux, lettre |
 | 4 | Saint-Valentin | accueil, soir, chambre, toast, cadeaux, lettre |
 | 5 | Anniversaire | accueil, soir, chambre, toast, cadeaux, lettre |
 | 6 | Pâques | accueil, soir, chambre, toast, cadeaux, lettre |
-| 7 | La Saint-Jean | accueil, soir, chambre, toast, cadeaux, lettre |
-| 8 | Dans le Sud | accueil, soir, chambre, toast, cadeaux, lettre |
-| 9 | Italie | accueil, soir, chambre, toast, cadeaux, lettre |
-| 10 | Grèce | accueil, soir, chambre, toast, cadeaux, lettre |
-| 11 | Maroc | accueil, soir, chambre, toast, cadeaux, lettre |
+| 7 | Dans le Sud | accueil, soir, chambre, toast, cadeaux, lettre |
+| 8 | Italie | accueil, soir, chambre, toast, cadeaux, lettre |
+| 9 | Grèce | accueil, soir, chambre, toast, cadeaux, lettre |
+| 10 | Maroc | accueil, soir, chambre, toast, cadeaux, lettre |
 
 Pour avancer vite, fais d'abord `accueil`, `soir` et `chambre` : ce sont les trois images les plus visibles.
 
 ## Jour de l'An (pour le 31 décembre)
 
 Référence à joindre : `images/nouvelan/accueil.webp`.
-
-**chambre**
-
-```text
-Format paysage, 1536 × 1024. Thème : Jour de l'An. Palette : bleu nuit, or, champagne. Chambre élégante aux draps ivoire et bleu nuit, confettis dorés, seau à champagne, feux d'artifice par la fenêtre. Ambiance de soirée, bas de l'image sombre.
-```
 
 **toast**
 
@@ -62,12 +55,6 @@ Format paysage, 1536 × 1024. Thème : Jour de l'An. Palette : bleu nuit, or, ch
 
 ```text
 Format paysage, 1536 × 1024. Thème : Jour de l'An. Palette : bleu nuit, or, champagne. Boîtes bleu nuit et or, masques de fête, cotillons, lumière scintillante. Ambiance de soirée, bas de l'image sombre.
-```
-
-**lettre**
-
-```text
-Format paysage, 1536 × 1024. Thème : Jour de l'An. Palette : bleu nuit, or, champagne. Enveloppe ivoire et ruban doré sur une table de fête, étincelles et feux d'artifice en forme de cœur au loin. Ambiance de soirée, bas de l'image sombre.
 ```
 
 ## Classique noir
@@ -250,46 +237,6 @@ Format paysage, 1536 × 1024. Thème : Pâques. Palette : lilas, vert tendre, ja
 
 ```text
 Format paysage, 1536 × 1024. Thème : Pâques. Palette : lilas, vert tendre, jaune doux, crème. Enveloppe crème et brin de cerisier sur une table de jardin, pétales qui tombent. Lumière claire et douce, image lumineuse.
-```
-
-## La Saint-Jean (pour le 24 juin)
-
-Référence à joindre : `images/velours/accueil.webp`, puis ta nouvelle image d'accueil de ce thème pour les suivantes.
-
-**accueil**
-
-```text
-Format portrait, 1024 × 1536. Thème : La Saint-Jean. Palette : bleu royal, blanc, orangé du feu. Bord d'un lac québécois au crépuscule, grand feu de joie, fanions bleus et blancs, forêt de conifères, ciel étoilé, deux chaises Adirondack vides. Ambiance de soirée, bas de l'image sombre.
-```
-
-**soir**
-
-```text
-Format paysage, 1536 × 1024. Thème : La Saint-Jean. Palette : bleu royal, blanc, orangé du feu. Galerie d'un chalet en bois, couvertures bleues et blanches, guitare posée, lanternes, feu et lac au loin. Ambiance de soirée, bas de l'image sombre.
-```
-
-**chambre**
-
-```text
-Format paysage, 1536 × 1024. Thème : La Saint-Jean. Palette : bleu royal, blanc, orangé du feu. Chambre de chalet en rondins, courtepointe bleue et blanche, fenêtre ouverte sur la nuit d'été et le lac, lampe à huile. Ambiance de soirée, bas de l'image sombre.
-```
-
-**toast**
-
-```text
-Format paysage, 1536 × 1024. Thème : La Saint-Jean. Palette : bleu royal, blanc, orangé du feu. Deux chopes de bière artisanale et des fraises sur une table de bois, feu de camp flou derrière. Ambiance de soirée, bas de l'image sombre.
-```
-
-**cadeaux**
-
-```text
-Format paysage, 1536 × 1024. Thème : La Saint-Jean. Palette : bleu royal, blanc, orangé du feu. Panier de pique-nique, boîtes aux rubans bleus, bouquet d'iris bleus, couverture au bord de l'eau. Ambiance de soirée, bas de l'image sombre.
-```
-
-**lettre**
-
-```text
-Format paysage, 1536 × 1024. Thème : La Saint-Jean. Palette : bleu royal, blanc, orangé du feu. Enveloppe et bouquet d'iris sur un quai de bois, feu d'artifice bleu et blanc reflété dans le lac. Ambiance de soirée, bas de l'image sombre.
 ```
 
 ## Dans le Sud
