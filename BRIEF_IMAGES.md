@@ -24,7 +24,7 @@ Garde les mêmes couleurs, la même lumière et le même niveau de détail d'une
 
 ## Où on en est
 
-Il reste **36 images**. Noël, Le Salon Rouge, La Saint-Jean, Maroc et Grèce sont complets.
+Il reste **30 images**. Noël, Le Salon Rouge, La Saint-Jean, Maroc, Grèce et Italie sont complets.
 
 | Ordre | Thème | Images à faire |
 |---|---|---|
@@ -35,7 +35,6 @@ Il reste **36 images**. Noël, Le Salon Rouge, La Saint-Jean, Maroc et Grèce so
 | 5 | Anniversaire | accueil, soir, chambre, toast, cadeaux, lettre |
 | 6 | Pâques | accueil, soir, chambre, toast, cadeaux, lettre |
 | 7 | Dans le Sud | accueil, soir, chambre, toast, cadeaux, lettre |
-| 8 | Italie | accueil, soir, chambre, toast, cadeaux, lettre |
 
 Pour avancer vite, fais d'abord `accueil`, `soir` et `chambre` : ce sont les trois images les plus visibles.
 
@@ -245,46 +244,6 @@ Format paysage, 1536 × 1024. Thème : Dans le Sud. Palette : corail, turquoise,
 
 ```text
 Format paysage, 1536 × 1024. Thème : Dans le Sud. Palette : corail, turquoise, or du couchant. Enveloppe et fleur de frangipanier sur le sable, cœur dessiné par des bougies, vagues douces. Ambiance de soirée, bas de l'image sombre.
-```
-
-## Italie
-
-Référence à joindre : `images/velours/accueil.webp`, puis ta nouvelle image d'accueil de ce thème pour les suivantes.
-
-**accueil**
-
-```text
-Format portrait, 1024 × 1536. Thème : Italie. Palette : terracotta, vert olive, rouge vin, or. Collines de Toscane au coucher du soleil, cyprès, villa de pierre, table dressée pour deux avec vin rouge et bougies. Ambiance de soirée, bas de l'image sombre.
-```
-
-**soir**
-
-```text
-Format paysage, 1536 × 1024. Thème : Italie. Palette : terracotta, vert olive, rouge vin, or. Salon d'une villa italienne, voûtes de pierre, fauteuil de cuir, foyer, bouteille de vin, vue sur les vignes. Ambiance de soirée, bas de l'image sombre.
-```
-
-**chambre**
-
-```text
-Format paysage, 1536 × 1024. Thème : Italie. Palette : terracotta, vert olive, rouge vin, or. Chambre rustique et raffinée, draps de lin, murs ocre, fenêtre ouverte sur la campagne, bougies. Ambiance de soirée, bas de l'image sombre.
-```
-
-**toast**
-
-```text
-Format paysage, 1536 × 1024. Thème : Italie. Palette : terracotta, vert olive, rouge vin, or. Deux verres de vin rouge, olives, pain, raisins, bougie dans une bouteille, vignes floues derrière. Ambiance de soirée, bas de l'image sombre.
-```
-
-**cadeaux**
-
-```text
-Format paysage, 1536 × 1024. Thème : Italie. Palette : terracotta, vert olive, rouge vin, or. Boîtes rouge vin et or, citrons, romarin, l'une entrouverte et lumineuse. Ambiance de soirée, bas de l'image sombre.
-```
-
-**lettre**
-
-```text
-Format paysage, 1536 × 1024. Thème : Italie. Palette : terracotta, vert olive, rouge vin, or. Enveloppe au sceau de cire rouge, rose et verre de vin sur un muret de pierre, coucher de soleil toscan. Ambiance de soirée, bas de l'image sombre.
 ```
 
 ## Si le résultat ne va pas
