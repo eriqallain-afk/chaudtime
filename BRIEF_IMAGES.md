@@ -24,14 +24,14 @@ Garde les mêmes couleurs, la même lumière et le même niveau de détail d'une
 
 ## Où on en est
 
-Il reste **18 images**. Noël, Le Salon Rouge, La Saint-Jean, Maroc, Grèce, Italie, Dans le Sud et Pâques sont complets.
+Il reste **12 images**. Noël, Le Salon Rouge, La Saint-Jean, Maroc, Grèce, Italie, Sous les tropiques et Pâques sont complets.
 
 | Ordre | Thème | Images à faire |
 |---|---|---|
 | 1 | Jour de l'An | toast, cadeaux |
-| 2 | Classique noir | toast, cadeaux, lettre |
+| 2 | Classique noir | toast, cadeaux |
 | 3 | Cocon | cadeaux |
-| 4 | Saint-Valentin | accueil, soir, chambre, toast, cadeaux, lettre |
+| 4 | Saint-Valentin | accueil |
 | 5 | Anniversaire | accueil, soir, chambre, toast, cadeaux, lettre |
 
 Pour avancer vite, fais d'abord `accueil`, `soir` et `chambre` : ce sont les trois images les plus visibles.
@@ -68,12 +68,6 @@ Format paysage, 1536 × 1024. Thème : Classique noir. Palette : noir profond, a
 Format paysage, 1536 × 1024. Thème : Classique noir. Palette : noir profond, argent, blanc, lueur de bougie. Boîtes noires aux rubans d'argent, l'une entrouverte d'où sort une lumière dorée. Ambiance de soirée, bas de l'image sombre.
 ```
 
-**lettre**
-
-```text
-Format paysage, 1536 × 1024. Thème : Classique noir. Palette : noir profond, argent, blanc, lueur de bougie. Enveloppe ivoire scellée de cire noire, plume, rose blanche et bougie sur un bureau ancien. Ambiance de soirée, bas de l'image sombre.
-```
-
 ## Cocon
 
 Référence à joindre : `images/cocon/soir.webp`.
@@ -86,42 +80,12 @@ Format paysage, 1536 × 1024. Thème : Cocon. Palette : crème, miel, rose poudr
 
 ## Saint-Valentin (pour le 14 février)
 
-Référence à joindre : `images/velours/accueil.webp`, puis ta nouvelle image d'accueil de ce thème pour les suivantes.
+Référence à joindre : `images/valentin/soir.webp`. En attendant, cette image sert aussi d'accueil.
 
 **accueil**
 
 ```text
-Format portrait, 1024 × 1536. Thème : Saint-Valentin. Palette : rose tendre, rouge framboise, crème, touches d'or. Table intime pour deux sur une terrasse fleurie à l'heure dorée, nappe crème, bouquet de roses rouges et roses, deux coupes de champagne rosé, bougies, pétales, guirlandes lumineuses, ciel rose au-dessus d'une ville romantique. Lumière claire et douce, image lumineuse.
-```
-
-**soir**
-
-```text
-Format paysage, 1536 × 1024. Thème : Saint-Valentin. Palette : rose tendre, rouge framboise, crème, touches d'or. Petit restaurant privé aux murs framboise, banquette de velours rose, table pour deux, roses, chandelles, grande fenêtre sur un ciel rose et la lune. Lumière claire et douce, image lumineuse.
-```
-
-**chambre**
-
-```text
-Format paysage, 1536 × 1024. Thème : Saint-Valentin. Palette : rose tendre, rouge framboise, crème, touches d'or. Lit aux draps crème et rose, cœur de pétales sur la couverture, bouquet de roses, chandelles, voilages légers, lumière du soir. Lumière claire et douce, image lumineuse.
-```
-
-**toast**
-
-```text
-Format paysage, 1536 × 1024. Thème : Saint-Valentin. Palette : rose tendre, rouge framboise, crème, touches d'or. Deux coupes de champagne rosé, fraises et chocolats fins, pétales de rose, chandelle, nappe crème. Lumière claire et douce, image lumineuse.
-```
-
-**cadeaux**
-
-```text
-Format paysage, 1536 × 1024. Thème : Saint-Valentin. Palette : rose tendre, rouge framboise, crème, touches d'or. Boîtes framboise et crème aux rubans dorés, l'une en forme de cœur, entrouverte et lumineuse, roses et chocolats. Lumière claire et douce, image lumineuse.
-```
-
-**lettre**
-
-```text
-Format paysage, 1536 × 1024. Thème : Saint-Valentin. Palette : rose tendre, rouge framboise, crème, touches d'or. Enveloppe crème scellée d'un cœur de cire rouge, rose, plume et chandelle sur un secrétaire ancien. Lumière claire et douce, image lumineuse.
+Format portrait, 1024 × 1536. Même style, mêmes couleurs et même lumière que l'image jointe. Palette : bordeaux, vieux rose, ivoire, or. Un balcon fleuri de roses grimpantes, la nuit, avec une petite table ronde dressée pour deux : nappe ivoire, deux coupes de champagne rosé, bouquet de roses rouges et roses, chandelles, pétales sur le sol. Au-dessus, une grande pleine lune et une fontaine dans le jardin au loin. Sujet centré, bas de l'image sombre et calme. Aucune personne, aucun texte.
 ```
 
 ## Anniversaire
