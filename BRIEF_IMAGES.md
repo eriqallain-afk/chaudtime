@@ -109,6 +109,15 @@ Palette : rouge brique, safran, émeraude, or.
 - **cadeaux** : Coffrets de bois sculpté, étoffes précieuses, épices, l'un des coffrets ouvert et lumineux.
 - **lettre** : Parchemin roulé et ruban safran, rose et lanterne sur un plateau de cuivre, dunes au clair de lune.
 
+### Cocon : dossier `images/cocon/`
+Palette claire : crème, miel, rose poudré, brun chaud. Paisible et tendre.
+- **accueil** : Alcôve douillette près d'une grande fenêtre sous une pluie fine, banquette couverte de coussins crème et d'un épais plaid de laine, deux tasses fumantes sur un plateau de bois, bougies couleur miel, roses pâles et gypsophile, livres anciens, lumière dorée très douce.
+- **soir** : Petit salon aux murs crème, grand fauteuil moelleux pour deux, plaid de laine, foyer doux, lampe à abat-jour de lin, pluie derrière la vitre, centre de l'image dégagé et lumineux.
+- **chambre** : Lit très moelleux aux draps de lin crème et rose poudré, montagne d'oreillers, couverture tricotée, guirlande lumineuse discrète, lumière du matin.
+- **toast** : Deux grandes tasses de chocolat chaud fumant, biscuits, miel, cannelle et petites fleurs sur une table de bois clair.
+- **cadeaux** : Panier d'osier rempli de douceurs : chaussettes de laine, savon, bougie, petits paquets de papier kraft aux rubans roses, l'un entrouvert et lumineux.
+- **lettre** : Enveloppe de papier artisanal, fleurs séchées, ruban rose et bougie au miel sur un plaid de laine, gouttes de pluie sur la vitre.
+
 ### Le Salon Rouge : dossier `images/rouge/`
 Palette : rouge profond, noir, argent vieilli, lueur de chandelles. Élégant et suggestif, jamais explicite. Joins `images/rouge/accueil.webp` comme référence.
 - **accueil** : fait.
