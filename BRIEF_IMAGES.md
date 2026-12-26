@@ -24,7 +24,7 @@ Garde les mêmes couleurs, la même lumière et le même niveau de détail d'une
 
 ## Où on en est
 
-Il reste **48 images**. Noël, Le Salon Rouge et La Saint-Jean sont complets.
+Il reste **42 images**. Noël, Le Salon Rouge, La Saint-Jean et Maroc sont complets.
 
 | Ordre | Thème | Images à faire |
 |---|---|---|
@@ -37,7 +37,6 @@ Il reste **48 images**. Noël, Le Salon Rouge et La Saint-Jean sont complets.
 | 7 | Dans le Sud | accueil, soir, chambre, toast, cadeaux, lettre |
 | 8 | Italie | accueil, soir, chambre, toast, cadeaux, lettre |
 | 9 | Grèce | accueil, soir, chambre, toast, cadeaux, lettre |
-| 10 | Maroc | accueil, soir, chambre, toast, cadeaux, lettre |
 
 Pour avancer vite, fais d'abord `accueil`, `soir` et `chambre` : ce sont les trois images les plus visibles.
 
@@ -327,46 +326,6 @@ Format paysage, 1536 × 1024. Thème : Grèce. Palette : blanc, bleu égéen, ro
 
 ```text
 Format paysage, 1536 × 1024. Thème : Grèce. Palette : blanc, bleu égéen, rose bougainvillier. Enveloppe blanche et sceau bleu, fleurs de bougainvillier sur un muret blanc, coucher de soleil sur la mer. Lumière claire et douce, image lumineuse.
-```
-
-## Maroc
-
-Référence à joindre : `images/velours/accueil.webp`, puis ta nouvelle image d'accueil de ce thème pour les suivantes.
-
-**accueil**
-
-```text
-Format portrait, 1024 × 1536. Thème : Maroc. Palette : rouge brique, safran, émeraude, or. Cour d'un riad la nuit, arches sculptées, lanternes ajourées, fontaine aux pétales de rose, zelliges émeraude, ciel étoilé. Ambiance de soirée, bas de l'image sombre.
-```
-
-**soir**
-
-```text
-Format paysage, 1536 × 1024. Thème : Maroc. Palette : rouge brique, safran, émeraude, or. Salon marocain, banquettes et coussins brodés, plateau de thé à la menthe, lanternes qui projettent des motifs de lumière. Ambiance de soirée, bas de l'image sombre.
-```
-
-**chambre**
-
-```text
-Format paysage, 1536 × 1024. Thème : Maroc. Palette : rouge brique, safran, émeraude, or. Lit à baldaquin aux voilages safran, tapis berbère, bougies, fenêtre en moucharabieh sous la lune. Ambiance de soirée, bas de l'image sombre.
-```
-
-**toast**
-
-```text
-Format paysage, 1536 × 1024. Thème : Maroc. Palette : rouge brique, safran, émeraude, or. Deux verres à thé dorés fumants, théière d'argent, dattes, pétales de rose, lueur de lanterne. Ambiance de soirée, bas de l'image sombre.
-```
-
-**cadeaux**
-
-```text
-Format paysage, 1536 × 1024. Thème : Maroc. Palette : rouge brique, safran, émeraude, or. Coffrets de bois sculpté, étoffes précieuses, épices, l'un des coffrets ouvert et lumineux. Ambiance de soirée, bas de l'image sombre.
-```
-
-**lettre**
-
-```text
-Format paysage, 1536 × 1024. Thème : Maroc. Palette : rouge brique, safran, émeraude, or. Parchemin roulé et ruban safran, rose et lanterne sur un plateau de cuivre, dunes au clair de lune. Ambiance de soirée, bas de l'image sombre.
 ```
 
 ## Si le résultat ne va pas
